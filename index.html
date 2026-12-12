@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf8f4">
+  <meta name="description" content="月と凪のサロン案内。メニュー、予約、お知らせ、会員カードをご覧いただけます。">
+  <title>月と凪｜リラクゼーションサロン</title>
+  <link rel="icon" href="assets/moon.png" type="image/png">
+  <link rel="preload" as="image" href="assets/room.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="./" data-home aria-label="月と凪 ホーム">
+        <span class="brand-symbol"><span class="icon moon" aria-hidden="true"></span></span>
+        <span><span class="brand-name">月と凪</span><span class="brand-caption" lang="en">TSUKI TO NAGI</span></span>
+      </a>
+      <button class="header-book" data-open="booking" type="button">
+        <span class="icon calendar" aria-hidden="true"></span>ご予約
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-label="サロンからのご案内">
+        <div class="hero-track" id="hero-track" tabindex="0" aria-label="横にスワイプしてご覧いただけます">
+          <article class="slide slide-room" aria-label="サロン紹介">
+            <img src="assets/room.webp" alt="" width="760" height="504" fetchpriority="high">
+            <div class="slide-copy">
+              <p class="hero-caption" lang="en">PRIVATE RELAXATION SALON</p>
+              <h1>ひと息ついて、<br>わたしに戻る。</h1>
+              <p class="hero-summary">静かな個室で、心ほどけるひととき。</p>
+              <button class="hero-button" data-open="booking" type="button">施術メニューを見る</button>
+            </div>
+          </article>
+          <article class="slide slide-towels" aria-label="施術メニュー">
+            <img src="assets/towels.webp" alt="" width="760" height="504" loading="lazy">
+            <div class="slide-copy">
+              <p class="hero-caption" lang="en">TREATMENT MENU</p>
+              <h2>今日の気分で<br>選ぶひととき。</h2>
+              <p class="hero-summary">ボディケア、アロマ、ドライヘッドスパ。</p>
+              <button class="hero-button" data-open="booking" type="button">コースを選ぶ</button>
+            </div>
+          </article>
+          <article class="slide slide-oils" aria-label="お取り扱い商品">
+            <img src="assets/oils.webp" alt="" width="760" height="504" loading="lazy">
+            <div class="slide-copy">
+              <p class="hero-caption" lang="en">SALON SELECTION</p>
+              <h2>心地よい香りを、<br>おうちでも。</h2>
+              <p class="hero-summary">サロンで使うアロマやケア用品をご紹介。</p>
+              <button class="hero-button" data-open="products" type="button">商品を見る</button>
+            </div>
+          </article>
+        </div>
+        <div class="carousel-controls" aria-label="表示するスライド">
+          <button type="button" data-slide="0" aria-label="スライド1 サロン紹介" aria-current="true"><span></span></button>
+          <button type="button" data-slide="1" aria-label="スライド2 施術メニュー"><span></span></button>
+          <button type="button" data-slide="2" aria-label="スライド3 お取り扱い商品"><span></span></button>
+        </div>
+      </section>
+
+      <section class="menu-section" id="salon-menu" aria-labelledby="menu-title">
+        <div class="section-title">
+          <h2 id="menu-title">サロンメニュー</h2>
+          <span aria-hidden="true"></span>
+        </div>
+
+        <button class="feature feature-news" data-open="news" type="button">
+          <span class="feature-photo" aria-hidden="true"></span>
+          <span class="feature-icon"><span class="icon bell" aria-hidden="true"></span></span>
+          <span class="feature-copy"><strong>新着情報</strong><span>サロンからのお知らせ</span></span>
+        </button>
+
+        <button class="feature feature-book" data-open="booking" type="button">
+          <span class="feature-photo" aria-hidden="true"></span>
+          <span class="feature-icon"><span class="icon calendar" aria-hidden="true"></span></span>
+          <span class="feature-copy"><strong>ご予約</strong><span>コース・日時はこちら</span></span>
+        </button>
+
+        <div class="cards">
+          <button class="member-card stamp-card" data-open="stamp" type="button">
+            <span class="card-icon"><span class="icon stamp" aria-hidden="true"></span></span>
+            <strong lang="en">Stamp Card</strong>
+            <span>来店スタンプ</span>
+          </button>
+          <button class="member-card point-card" data-open="points" type="button">
+            <span class="card-icon"><span class="icon coins" aria-hidden="true"></span></span>
+            <strong lang="en">Point Card</strong>
+            <span>保有ポイント</span>
+          </button>
+        </div>
+
+        <div class="link-list">
+          <button class="mini-link" data-open="coupons" type="button">
+            <span class="mini-icon mauve"><span class="icon ticket" aria-hidden="true"></span></span>
+            <span><strong>クーポン</strong><small>サロンの特典を見る</small></span>
+          </button>
+          <button class="mini-link" data-open="line" type="button">
+            <span class="mini-icon green"><span class="icon chat" aria-hidden="true"></span></span>
+            <span><strong lang="en">LINE</strong><small>サロンへのお問い合わせ</small></span>
+          </button>
+          <button class="mini-link" data-open="products" type="button">
+            <span class="mini-icon sand"><span class="icon bag" aria-hidden="true"></span></span>
+            <span><strong>お取り扱い商品</strong><small>アロマ・ケア用品をご紹介</small></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="shop" aria-labelledby="shop-title">
+        <div class="shop-photo">
+          <img src="assets/reception.webp" alt="木のカウンターと花をしつらえたサロンの受付イメージ" width="760" height="504" loading="lazy">
+        </div>
+        <div class="shop-copy">
+          <p class="shop-caption" lang="en">SHOP INFO</p>
+          <h2 id="shop-title">サロン案内</h2>
+          <p>ご来店前に、営業時間やご利用の流れをご確認いただけます。</p>
+          <button class="outline-button" data-open="shop" type="button">店舗情報を見る</button>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span class="icon moon" aria-hidden="true"></span>
+        <span class="footer-name">月と凪</span>
+        <p>サロンサイトのサンプルです。</p>
+      </footer>
+    </main>
+
+    <nav class="bottom-nav" aria-label="メインメニュー">
+      <a class="nav-item active" href="./" data-home aria-current="page">
+        <span class="icon home" aria-hidden="true"></span><span>ホーム</span>
+      </a>
+      <button type="button" class="nav-item" data-open="stamp" aria-haspopup="dialog">
+        <span class="icon stamp" aria-hidden="true"></span><span>スタンプ</span>
+      </button>
+      <button type="button" class="nav-item" data-open="points" aria-haspopup="dialog">
+        <span class="icon coins" aria-hidden="true"></span><span>ポイント</span>
+      </button>
+      <button type="button" class="nav-item" data-open="news" aria-haspopup="dialog">
+        <span class="icon bell" aria-hidden="true"></span><span>新着情報</span>
+      </button>
+      <button type="button" class="nav-item" data-open="menu" aria-haspopup="dialog">
+        <span class="icon menu" aria-hidden="true"></span><span>メニュー</span>
+      </button>
+    </nav>
+  </div>
+
+  <dialog class="sheet" id="detail" aria-labelledby="detail-title">
+    <div class="sheet-interior">
+      <div class="sheet-heading">
+        <h2 id="detail-title"></h2>
+        <button class="close-button" type="button" data-close aria-label="閉じる" autofocus>
+          <span class="icon close" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div id="detail-content"></div>
+    </div>
+  </dialog>
+
+  <template id="view-booking">
+    <p class="notice">デモ予約です。選択した内容はこのブラウザーに保存されます。</p>
+    <div class="booking-current" data-booking-current hidden></div>
+    <form class="booking-form">
+      <label for="course">コース</label>
+      <select id="course" name="course" required>
+        <option value="">コースを選ぶ</option>
+        <option value="body">全身ボディケア（60分）</option>
+        <option value="aroma">アロマトリートメント（90分）</option>
+        <option value="head">ドライヘッドスパ（45分）</option>
+      </select>
+      <label for="day">希望日</label>
+      <input type="date" id="day" name="day" required>
+      <label for="slot">開始時間</label>
+      <select id="slot" name="slot" required disabled>
+        <option value="">日付を選んでください</option>
+      </select>
+      <p class="form-status" role="status"></p>
+      <button class="primary-button" type="submit">内容を確認する</button>
+    </form>
+  </template>
+
+  <template id="view-confirm">
+    <p>こちらの内容でデモ予約を保存します。</p>
+    <dl class="summary" data-booking-summary></dl>
+    <p class="form-status" role="status"></p>
+    <button class="primary-button" type="button" data-save-booking>デモ予約を保存する</button>
+    <button class="text-button" type="button" data-open="booking">入力に戻る</button>
+  </template>
+
+  <template id="view-news">
+    <article class="news-item">
+      <span class="tag">サンプル</span>
+      <h3>サロンサイトのご案内</h3>
+      <p>ご希望のコースや日程は「ご予約」からお選びいただけます。来店スタンプや保有ポイントは、画面下のメニューからご確認ください。</p>
+    </article>
+    <article class="news-item">
+      <span class="tag">ご来店案内</span>
+      <h3>初めてご利用の方へ</h3>
+      <p>受付後に、気になる箇所や施術のご希望をお伺いします。詳しくはサロン案内をご覧ください。</p>
+      <button type="button" class="outline-button" data-open="shop">サロン案内を見る</button>
+    </article>
+  </template>
+
+  <template id="view-stamp">
+    <div class="loyalty-display">
+      <p class="loyalty-brand">TSUKI TO NAGI</p>
+      <p class="loyalty-number">0 <span>/ 5 スタンプ</span></p>
+      <div class="stamp-slots" aria-hidden="true">
+        <span><i class="icon stamp"></i></span><span><i class="icon stamp"></i></span><span><i class="icon stamp"></i></span><span><i class="icon stamp"></i></span><span><i class="icon stamp"></i></span>
+      </div>
+    </div>
+    <p class="notice">サンプルのスタンプカードです。</p>
+  </template>
+
+  <template id="view-points">
+    <div class="loyalty-display mint">
+      <p>保有ポイント</p>
+      <p class="loyalty-number">0 <span>pt</span></p>
+    </div>
+    <p class="notice">サンプルのポイントカードです。</p>
+    <button class="outline-button" data-open="products" type="button">お取り扱い商品を見る</button>
+  </template>
+
+  <template id="view-coupons">
+    <article class="coupon">
+      <span class="tag">サンプル特典</span>
+      <h3>初めてのご来店</h3>
+      <p>初回限定クーポンの表示例です。</p>
+    </article>
+  </template>
+
+  <template id="view-line">
+    <p>公式LINEのリンクは準備中です。</p>
+    <button class="outline-button" data-open="shop" type="button">サロン案内を見る</button>
+  </template>
+
+  <template id="view-products">
+    <img class="sheet-photo" src="assets/oils.webp" width="760" height="504" alt="琥珀色のボトルとアロマ用品のイメージ" loading="lazy">
+    <dl class="summary">
+      <div><dt>アロマオイル</dt><dd>お部屋で香りを楽しむためのオイル。</dd></div>
+      <div><dt>バスソルト</dt><dd>自宅でゆったり過ごす日のバスアイテム。</dd></div>
+      <div><dt>ボディオイル</dt><dd>お風呂上がりに使えるケアオイル。</dd></div>
+    </dl>
+    <p class="notice">お取り扱い商品の掲載例です。</p>
+  </template>
+
+  <template id="view-shop">
+    <img class="sheet-photo" src="assets/reception.webp" width="760" height="504" alt="サロン受付のイメージ" loading="lazy">
+    <dl class="summary">
+      <div><dt>店名</dt><dd>月と凪（仮称）</dd></div>
+      <div><dt>営業時間例</dt><dd>10:00〜19:00</dd></div>
+      <div><dt>ご利用方法</dt><dd>事前予約制</dd></div>
+    </dl>
+    <p>ご予約時にコースをお選びください。ご来店後、施術前にお悩みやご希望をお伺いします。</p>
+    <p class="notice">所在地と連絡先は準備中です。</p>
+    <button class="primary-button" data-open="booking" type="button">予約画面へ</button>
+  </template>
+
+  <template id="view-menu">
+    <div class="sheet-menu">
+      <button type="button" data-open="booking"><i class="icon calendar" aria-hidden="true"></i>ご予約</button>
+      <button type="button" data-open="coupons"><i class="icon ticket" aria-hidden="true"></i>クーポン</button>
+      <button type="button" data-open="line"><i class="icon chat" aria-hidden="true"></i>LINE</button>
+      <button type="button" data-open="products"><i class="icon bag" aria-hidden="true"></i>お取り扱い商品</button>
+      <button type="button" data-open="shop"><i class="icon pin" aria-hidden="true"></i>サロン案内</button>
+    </div>
+  </template>
+</body>
+</html>
