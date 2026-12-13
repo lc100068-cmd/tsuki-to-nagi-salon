@@ -82,9 +82,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 .brand-symbol .icon { width: 1.6rem; height: 1.6rem; }
 
-.brand-name, .brand-caption { display: block; }
-.brand-name { font: 1.28rem/1.23 var(--serif); letter-spacing: .13em; }
-.brand-caption { margin-top: .2rem; color: var(--muted); font: .64rem/1.2 var(--sans); letter-spacing: .16em; }
+.brand-name { font: 700 1.35rem/1.23 var(--sans); letter-spacing: .02em; }
 
 .header-book, .hero-button, .primary-button, .outline-button {
   border: 1px solid transparent;
@@ -170,6 +168,12 @@ main { padding: .85rem var(--page-inset) calc(4.8rem + env(safe-area-inset-botto
   margin: 0;
   font: 400 clamp(1.9rem, 8.25vw, 3rem) / 1.31 var(--serif);
   letter-spacing: .035em;
+}
+
+.slide-room h1 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  font-size: clamp(1.35rem, 6vw, 2.5rem);
+  letter-spacing: .015em;
 }
 
 .hero-summary { margin: .75rem 0 1.14rem; font-size: .875rem; line-height: 1.6; }
